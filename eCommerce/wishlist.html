@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wishlist | GandaNation - Premium Beauty & Cosmetics</title>
+    <link rel="stylesheet" href="wishlist.css">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="top-bar">
+            <div class="top-bar-content">
+                <p><i class="fas fa-fire"></i> Summer Sale. up to 40% off.</p>
+                <div class="top-bar-actions">
+                    <a href="tel:+639942776354"><i class="fas fa-phone"></i> +63 994 277 6354</a>
+                    <a href="mailto:gandanation@gmail.com"><i class="fas fa-envelope"></i> gandanation@gmail.com</a>
+                </div>
+            </div>
+        </div>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="images/vice-logo.png" alt="GandaNation Logo">
+                </a>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="products.html">Products</a></li>
+                <li><a href="arrivals.html">New Arrivals</a></li>
+                <li><a href="collections.html">Collections</a></li>
+            </ul>
+            <div class="nav-icons">
+                <a href="https://facebook.com/vicecosmetics/" target="_blank" class="social-link">
+                    <i class="fab fa-facebook-f social-icon"></i>
+                </a>
+                <a href="https://x.com/vicecosmeticsph" target="_blank" class="social-link">
+                    <i class="fab fa-twitter social-icon"></i>
+                </a>
+                <a href="https://www.instagram.com/vicecosmeticsph/?hl=en" target="_blank" class="social-link">
+                    <i class="fab fa-instagram social-icon"></i>
+                </a>
+                <a href="cart.html" class="cart-link">
+                    <i class="fas fa-shopping-cart cart-icon" id="cartIcon"></i>
+                    <span class="cart-count">0</span>
+                </a>
+                <a href="wishlist.html" class="wishlist-icon">
+                    <i class="fas fa-heart"></i>
+                    <span class="wishlist-count">0</span>
+                </a>
+                <div class="user-dropdown">
+                    <a href="#" id="userIcon"><i class="fas fa-user user-icon"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="profile.html"><i class="fas fa-user-circle"></i> Profile</a>
+                        <a href="login.html"><i class="fas fa-sign-in-alt"></i> Log In</a>
+                        <a href="register.html"><i class="fas fa-user-plus"></i> Register</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <script>
+        const userDropdown = document.querySelector('.user-dropdown');
+        const userIcon = document.getElementById('userIcon');
+        userIcon && userIcon.addEventListener('click', (e) => {
+            e.preventDefault();
+            userDropdown.classList.toggle('active');
+        });
+        document.addEventListener('click', (e) => {
+            if (userDropdown && !userDropdown.contains(e.target)) {
+                userDropdown.classList.remove('active');
+            }
+        });
+    </script>
+
+    <main class="wishlist-page">
+        <!-- Enhanced Hero Section -->
+        <section class="wishlist-hero">
+            <div class="hero-background">
+                <div class="floating-hearts">
+                    <i class="fas fa-heart"></i>
+                    <i class="fas fa-heart"></i>
+                    <i class="fas fa-heart"></i>
+                    <i class="fas fa-heart"></i>
+                    <i class="fas fa-heart"></i>
+                </div>
+            </div>
+            <div class="hero-content">
+                <div class="hero-icon">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <h1>My Wishlist</h1>
+                <p>Save your favorite products and add them to cart when you're ready to purchase.</p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" id="wishlist-count">0</span>
+                        <span class="stat-label">Items</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" id="total-value">₱0</span>
+                        <span class="stat-label">Total Value</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Enhanced Content Section -->
+        <section class="wishlist-content">
+            <div class="content-header">
+                <div class="header-left">
+                    <h2>Your Saved Items</h2>
+                    <p>Products you've added to your wishlist</p>
+                </div>
+                <div class="header-actions">
+                    <button class="btn-clear-all" id="clearAllWishlist">
+                        <i class="fas fa-trash"></i>
+                        Clear All
+                    </button>
+                    <button class="btn-add-all" id="addAllToCart">
+                        <i class="fas fa-shopping-cart"></i>
+                        Add All to Cart
+                    </button>
+                </div>
+            </div>
+
+            <div id="wishlist-container">
+                <!-- Wishlist items will be rendered here -->
+            </div>
+
+            <!-- Enhanced Empty State -->
+            <div id="empty-wishlist" class="empty-wishlist" style="display: none;">
+                <div class="empty-icon">
+                    <i class="fas fa-heart-broken"></i>
+                </div>
+                <h3>Your wishlist is empty</h3>
+                <p>Start exploring our amazing products and add your favorites to your wishlist!</p>
+                <div class="empty-actions">
+                    <a href="products.html" class="btn-shop-now">
+                        <i class="fas fa-shopping-bag"></i>
+                        Start Shopping
+                    </a>
+                    <a href="collections.html" class="btn-browse-collections">
+                        <i class="fas fa-star"></i>
+                        Browse Collections
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick Actions Section -->
+        <section class="quick-actions">
+            <div class="actions-container">
+                <div class="action-card">
+                    <div class="action-icon">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <h3>Gift Ideas</h3>
+                    <p>Perfect for your loved ones</p>
+                    <a href="products.html" class="action-link">Explore</a>
+                </div>
+                <div class="action-card">
+                    <div class="action-icon">
+                        <i class="fas fa-fire"></i>
+                    </div>
+                    <h3>Trending Now</h3>
+                    <p>Most popular products</p>
+                    <a href="arrivals.html" class="action-link">Discover</a>
+                </div>
+                <div class="action-card">
+                    <div class="action-icon">
+                        <i class="fas fa-percent"></i>
+                    </div>
+                    <h3>Special Offers</h3>
+                    <p>Limited time deals</p>
+                    <a href="products.html" class="action-link">Shop Now</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Enhanced Pre-Footer Section -->
+    <section class="pre-footer">
+        <div class="pre-footer-top">
+            <div class="feature">
+                <div class="feature-icon">
+                    <i class="fas fa-undo"></i>
+                </div>
+                <h4>60-DAY RETURN POLICY</h4>
+                <p>Shop with confidence knowing you have up to 60 days to return any product, hassle-free.</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">
+                    <i class="fas fa-shipping-fast"></i>
+                </div>
+                <h4>FREE SHIPPING</h4>
+                <p>Enjoy fast, free shipping on all orders with no minimum purchase required.</p>
+            </div>
+            <div class="newsletter">
+                <div class="newsletter-header">
+                    <h4>Newsletter Sign Up</h4>
+                    <p>Get exclusive offers and beauty tips delivered to your inbox</p>
+                </div>
+                <form class="newsletter-form">
+                    <div class="input-group">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit">
+                            <i class="fas fa-paper-plane"></i>
+                            SUBSCRIBE
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <div class="pre-footer-bottom">
+            <div class="footer-col brand">
+                <img src="images/vice-logo.png" alt="GandaNation Logo">
+                <p>Stay connected and discover more by visiting us on our social media channels.</p>
+                <div class="social-icons">
+                    <a href="https://facebook.com/vicecosmetics" target="_blank" class="social-link">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://x.com/vicecosmeticsph" target="_blank" class="social-link">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="https://www.instagram.com/vicecosmeticsph/?hl=en" target="_blank" class="social-link">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Information</h4>
+                <ul>
+                    <li><a href="about.html"><i class="fas fa-info-circle"></i> About Us</a></li>
+                    <li><a href="awards.html"><i class="fas fa-trophy"></i> Awards & Achievements</a></li>
+                    <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Discover</h4>
+                <ul>
+                    <li><a href="products.html?category=eyes"><i class="fas fa-eye"></i> Eyes</a></li>
+                    <li><a href="products.html?category=cheeks"><i class="fas fa-heart"></i> Cheeks</a></li>
+                    <li><a href="products.html?category=lips"><i class="fas fa-kiss-wink-heart"></i> Lips</a></li>
+                    <li><a href="products.html?category=face"><i class="fas fa-user"></i> Face</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Locate Us</h4>
+                <div class="contact-info">
+                    <p><i class="fas fa-map-marker-alt"></i> San Juan City, Metro Manila, Philippines 1500</p>
+                    <p><i class="fas fa-phone"></i> +63 994 277 6354</p>
+                    <p><i class="fas fa-envelope"></i> gandanation@gmail.com</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 GandaNation. All Rights Reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Cookie Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="cart.js"></script>
+    <script src="wishlist.js"></script>
+</body>
+</html>

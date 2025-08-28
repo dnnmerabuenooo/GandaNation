@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Arrivals | GandaNation</title>
+    <link rel="stylesheet" href="arrivals.css">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="wishlist.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="top-bar">
+            <div class="top-bar-content">
+                <p><i class="fas fa-fire"></i> Summer Sale. up to 40% off.</p>
+                <div class="top-bar-actions">
+                    <a href="tel:+639942776354"><i class="fas fa-phone"></i> +63 994 277 6354</a>
+                    <a href="mailto:gandanation@gmail.com"><i class="fas fa-envelope"></i> gandanation@gmail.com</a>
+                </div>
+            </div>
+        </div>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="images/vice-logo.png" alt="GandaNation Logo">
+                </a>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="products.html">Products</a></li>
+                <li><a href="arrivals.html">New Arrivals</a></li>
+                <li><a href="collections.html">Collections</a></li>
+            </ul>
+            <div class="nav-icons">
+                <a href="https://facebook.com/vicecosmetics/" target="_blank" class="social-link">
+                    <i class="fab fa-facebook-f social-icon"></i>
+                </a>
+                <a href="https://x.com/vicecosmeticsph" target="_blank" class="social-link">
+                    <i class="fab fa-twitter social-icon"></i>
+                </a>
+                <a href="https://www.instagram.com/vicecosmeticsph/?hl=en" target="_blank" class="social-link">
+                    <i class="fab fa-instagram social-icon"></i>
+                </a>
+                <a href="cart.html" class="cart-link">
+                    <i class="fas fa-shopping-cart cart-icon" id="cartIcon"></i>
+                    <span class="cart-count">0</span>
+                </a>
+                <a href="wishlist.html" class="wishlist-icon">
+                    <i class="fas fa-heart"></i>
+                    <span class="wishlist-count">0</span>
+                </a>
+                <div class="user-dropdown">
+                    <a href="#" id="userIcon"><i class="fas fa-user user-icon"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="profile.html"><i class="fas fa-user-circle"></i> Profile</a>
+                        <a href="login.html"><i class="fas fa-sign-in-alt"></i> Log In</a>
+                        <a href="register.html"><i class="fas fa-user-plus"></i> Register</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <script>
+        const userDropdown = document.querySelector('.user-dropdown');
+        const userIcon = document.getElementById('userIcon');
+        userIcon && userIcon.addEventListener('click', (e) => {
+            e.preventDefault();
+            userDropdown.classList.toggle('active');
+        });
+        document.addEventListener('click', (e) => {
+            if (userDropdown && !userDropdown.contains(e.target)) {
+                userDropdown.classList.remove('active');
+            }
+        });
+    </script>
+
+    <main class="arrivals-page">
+        <section class="arrivals-hero">
+            <h1>New Arrivals</h1>
+            <p>Discover the latest beauty trends and fresh shades just for you.</p>
+        </section>
+
+        <section class="arrivals-grid">
+            <!-- Lip Products -->
+            <article class="product-card">
+                <button class="wishlist-btn" onclick="toggleWishlist(101)" id="wishlist-btn-101">
+                    <i class="fas fa-heart"></i>
+                </button>
+                <div class="product-image">
+                    <img src="images/latest1.png" alt="BT21 Lip Tint – TATA (Coral)">
+                    <div class="shade-indicator coral"></div>
+                </div>
+                <div class="card-body">
+                    <h3>BT21 Lip Tint – TATA</h3>
+                    <p class="shade-name">Coral Crush</p>
+                    <p>Lightweight gel tint with juicy payoff and comfy wear. Stain that lasts.</p>
+                    <div class="price-row">
+                        <span class="price">₱149.50</span>
+                        <button class="add-btn" onclick="addToCart(101)">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <button class="wishlist-btn" onclick="toggleWishlist(102)" id="wishlist-btn-102">
+                    <i class="fas fa-heart"></i>
+                </button>
+                <div class="product-image">
+                    <img src="images/latest1.png" alt="BT21 Lip Tint – TATA (Rose)">
+                    <div class="shade-indicator rose"></div>
+                </div>
+                <div class="card-body">
+                    <h3>BT21 Lip Tint – TATA</h3>
+                    <p class="shade-name">Rose Petal</p>
+                    <p>Lightweight gel tint with juicy payoff and comfy wear. Stain that lasts.</p>
+                    <div class="price-row">
+                        <span class="price">₱149.50</span>
+                        <button class="add-btn" onclick="addToCart(102)">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <button class="wishlist-btn" onclick="toggleWishlist(103)" id="wishlist-btn-103">
+                    <i class="fas fa-heart"></i>
+                </button>
+                <div class="product-image">
+                    <img src="images/latest1.png" alt="BT21 Lip Tint – TATA (Berry)">
+                    <div class="shade-indicator berry"></div>
+                </div>
+                <div class="card-body">
+                    <h3>BT21 Lip Tint – TATA</h3>
+                    <p class="shade-name">Berry Bliss</p>
+                    <p>Lightweight gel tint with juicy payoff and comfy wear. Stain that lasts.</p>
+                    <div class="price-row">
+                        <span class="price">₱149.50</span>
+                        <button class="add-btn" onclick="addToCart(103)">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Blush Products -->
+            <article class="product-card">
+                <button class="wishlist-btn" onclick="toggleWishlist(201)" id="wishlist-btn-201">
+                    <i class="fas fa-heart"></i>
+                </button>
+                <div class="product-image">
+                    <img src="images/latest2.png" alt="Good Vibes Blush – Coral Crush">
+                    <div class="shade-indicator coral-blush"></div>
+                </div>
+                <div class="card-body">
+                    <h3>Good Vibes Blush</h3>
+                    <p class="shade-name">Coral Crush</p>
+                    <p>Silky powder blush that blends seamlessly for a healthy, sun-kissed flush.</p>
+                    <div class="price-row">
+                        <span class="price">₱89.99</span>
+                        <button class="add-btn" onclick="addToCart(201)">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <button class="wishlist-btn" onclick="toggleWishlist(202)" id="wishlist-btn-202">
+                    <i class="fas fa-heart"></i>
+                </button>
+                <div class="product-image">
+                    <img src="images/latest2.png" alt="Good Vibes Blush – Peach Dream">
+                    <div class="shade-indicator peach"></div>
+                </div>
+                <div class="card-body">
+                    <h3>Good Vibes Blush</h3>
+                    <p class="shade-name">Peach Dream</p>
+                    <p>Silky powder blush that blends seamlessly for a healthy, sun-kissed flush.</p>
+                    <div class="price-row">
+                        <span class="price">₱89.99</span>
+                        <button class="add-btn" onclick="addToCart(202)">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <button class="wishlist-btn" onclick="toggleWishlist(203)" id="wishlist-btn-203">
+                    <i class="fas fa-heart"></i>
+                </button>
+                <div class="product-image">
+                    <img src="images/latest2.png" alt="Good Vibes Blush – Pink Glow">
+                    <div class="shade-indicator pink-glow"></div>
+                </div>
+                <div class="card-body">
+                    <h3>Good Vibes Blush</h3>
+                    <p class="shade-name">Pink Glow</p>
+                    <p>Silky powder blush that blends seamlessly for a healthy, sun-kissed flush.</p>
+                    <div class="price-row">
+                        <span class="price">₱89.99</span>
+                        <button class="add-btn" onclick="addToCart(203)">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Brow Products -->
+            <article class="product-card">
+                <button class="wishlist-btn" onclick="toggleWishlist(301)" id="wishlist-btn-301">
+                    <i class="fas fa-heart"></i>
+                </button>
+                <div class="product-image">
+                    <img src="images/latest3.png" alt="Gandoll Brow Pencil – Deep Brown">
+                    <div class="shade-indicator deep-brown"></div>
+                </div>
+                <div class="card-body">
+                    <h3>Gandoll Brow Pencil</h3>
+                    <p class="shade-name">Deep Brown</p>
+                    <p>Micro-precise tip for hair-like strokes. Smudge-proof with all-day hold.</p>
+                    <div class="price-row">
+                        <span class="price">₱199.99</span>
+                        <button class="add-btn" onclick="addToCart(301)">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <button class="wishlist-btn" onclick="toggleWishlist(302)" id="wishlist-btn-302">
+                    <i class="fas fa-heart"></i>
+                </button>
+                <div class="product-image">
+                    <img src="images/latest3.png" alt="Gandoll Brow Pencil – Medium Brown">
+                    <div class="shade-indicator medium-brown"></div>
+                </div>
+                <div class="card-body">
+                    <h3>Gandoll Brow Pencil</h3>
+                    <p class="shade-name">Medium Brown</p>
+                    <p>Micro-precise tip for hair-like strokes. Smudge-proof with all-day hold.</p>
+                    <div class="price-row">
+                        <span class="price">₱199.99</span>
+                        <button class="add-btn" onclick="addToCart(302)">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <button class="wishlist-btn" onclick="toggleWishlist(303)" id="wishlist-btn-303">
+                    <i class="fas fa-heart"></i>
+                </button>
+                <div class="product-image">
+                    <img src="images/latest3.png" alt="Gandoll Brow Pencil – Light Brown">
+                    <div class="shade-indicator light-brown"></div>
+                </div>
+                <div class="card-body">
+                    <h3>Gandoll Brow Pencil</h3>
+                    <p class="shade-name">Light Brown</p>
+                    <p>Micro-precise tip for hair-like strokes. Smudge-proof with all-day hold.</p>
+                    <div class="price-row">
+                        <span class="price">₱199.99</span>
+                        <button class="add-btn" onclick="addToCart(303)">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Liquid Lipstick Products -->
+            <article class="product-card">
+                <button class="wishlist-btn" onclick="toggleWishlist(401)" id="wishlist-btn-401">
+                    <i class="fas fa-heart"></i>
+                </button>
+                <div class="product-image">
+                    <img src="images/latest4.png" alt="Phenomenal Liquid Lipstick – Kering-Keri">
+                    <div class="shade-indicator kering-keri"></div>
+                </div>
+                <div class="card-body">
+                    <h3>Phenomenal Liquid Lipstick</h3>
+                    <p class="shade-name">Kering-Keri</p>
+                    <p>Soft matte liquid lipstick with intense color and lightweight feel.</p>
+                    <div class="price-row">
+                        <span class="price">₱72.50</span>
+                        <button class="add-btn" onclick="addToCart(401)">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <button class="wishlist-btn" onclick="toggleWishlist(402)" id="wishlist-btn-402">
+                    <i class="fas fa-heart"></i>
+                </button>
+                <div class="product-image">
+                    <img src="images/latest4.png" alt="Phenomenal Liquid Lipstick – Beso">
+                    <div class="shade-indicator beso"></div>
+                </div>
+                <div class="card-body">
+                    <h3>Phenomenal Liquid Lipstick</h3>
+                    <p class="shade-name">Beso</p>
+                    <p>Soft matte liquid lipstick with intense color and lightweight feel.</p>
+                    <div class="price-row">
+                        <span class="price">₱72.50</span>
+                        <button class="add-btn" onclick="addToCart(402)">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <button class="wishlist-btn" onclick="toggleWishlist(403)" id="wishlist-btn-403">
+                    <i class="fas fa-heart"></i>
+                </button>
+                <div class="product-image">
+                    <img src="images/latest4.png" alt="Phenomenal Liquid Lipstick – Nude">
+                    <div class="shade-indicator nude"></div>
+                </div>
+                <div class="card-body">
+                    <h3>Phenomenal Liquid Lipstick</h3>
+                    <p class="shade-name">Nude</p>
+                    <p>Soft matte liquid lipstick with intense color and lightweight feel.</p>
+                    <div class="price-row">
+                        <span class="price">₱72.50</span>
+                        <button class="add-btn" onclick="addToCart(403)">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Highlighter Products -->
+            <article class="product-card">
+                <button class="wishlist-btn" onclick="toggleWishlist(501)" id="wishlist-btn-501">
+                    <i class="fas fa-heart"></i>
+                </button>
+                <div class="product-image">
+                    <img src="images/new-arrival.png" alt="Endlezz Highlighter – Moonbeam">
+                    <div class="shade-indicator moonbeam"></div>
+                </div>
+                <div class="card-body">
+                    <h3>Endlezz Highlighter</h3>
+                    <p class="shade-name">Moonbeam</p>
+                    <p>Butter-soft highlighter with glass-skin sheen. Buildable and blendable.</p>
+                    <div class="price-row">
+                        <span class="price">₱299.00</span>
+                        <button class="add-btn" onclick="addToCart(501)">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <button class="wishlist-btn" onclick="toggleWishlist(502)" id="wishlist-btn-502">
+                    <i class="fas fa-heart"></i>
+                </button>
+                <div class="product-image">
+                    <img src="images/new-arrival.png" alt="Endlezz Highlighter – Sunset">
+                    <div class="shade-indicator sunset"></div>
+                </div>
+                <div class="card-body">
+                    <h3>Endlezz Highlighter</h3>
+                    <p class="shade-name">Sunset</p>
+                    <p>Butter-soft highlighter with glass-skin sheen. Buildable and blendable.</p>
+                    <div class="price-row">
+                        <span class="price">₱299.00</span>
+                        <button class="add-btn" onclick="addToCart(502)">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <button class="wishlist-btn" onclick="toggleWishlist(503)" id="wishlist-btn-503">
+                    <i class="fas fa-heart"></i>
+                </button>
+                <div class="product-image">
+                    <img src="images/new-arrival.png" alt="Endlezz Highlighter – Aurora">
+                    <div class="shade-indicator aurora"></div>
+                </div>
+                <div class="card-body">
+                    <h3>Endlezz Highlighter</h3>
+                    <p class="shade-name">Aurora</p>
+                    <p>Butter-soft highlighter with glass-skin sheen. Buildable and blendable.</p>
+                    <div class="price-row">
+                        <span class="price">₱299.00</span>
+                        <button class="add-btn" onclick="addToCart(503)">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Lip Kit Products -->
+            <article class="product-card">
+                <button class="wishlist-btn" onclick="toggleWishlist(601)" id="wishlist-btn-601">
+                    <i class="fas fa-heart"></i>
+                </button>
+                <div class="product-image">
+                    <img src="images/special-offer.png" alt="Vice Velvet Lip Kit – Beso">
+                    <div class="shade-indicator velvet-beso"></div>
+                </div>
+                <div class="card-body">
+                    <h3>Vice Velvet Lip Kit</h3>
+                    <p class="shade-name">Beso</p>
+                    <p>Creamy velvet lip with matching liner for full, plush-looking lips.</p>
+                    <div class="price-row">
+                        <span class="price">₱259.00</span>
+                        <button class="add-btn" onclick="addToCart(601)">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <button class="wishlist-btn" onclick="toggleWishlist(602)" id="wishlist-btn-602">
+                    <i class="fas fa-heart"></i>
+                </button>
+                <div class="product-image">
+                    <img src="images/special-offer.png" alt="Vice Velvet Lip Kit – Rose">
+                    <div class="shade-indicator velvet-rose"></div>
+                </div>
+                <div class="card-body">
+                    <h3>Vice Velvet Lip Kit</h3>
+                    <p class="shade-name">Rose</p>
+                    <p>Creamy velvet lip with matching liner for full, plush-looking lips.</p>
+                    <div class="price-row">
+                        <span class="price">₱259.00</span>
+                        <button class="add-btn" onclick="addToCart(602)">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <button class="wishlist-btn" onclick="toggleWishlist(603)" id="wishlist-btn-603">
+                    <i class="fas fa-heart"></i>
+                </button>
+                <div class="product-image">
+                    <img src="images/special-offer.png" alt="Vice Velvet Lip Kit – Berry">
+                    <div class="shade-indicator velvet-berry"></div>
+                </div>
+                <div class="card-body">
+                    <h3>Vice Velvet Lip Kit</h3>
+                    <p class="shade-name">Berry</p>
+                    <p>Creamy velvet lip with matching liner for full, plush-looking lips.</p>
+                    <div class="price-row">
+                        <span class="price">₱259.00</span>
+                        <button class="add-btn" onclick="addToCart(603)">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <section class="pre-footer">
+        <div class="pre-footer-top">
+            <div class="feature">
+                <div class="feature-icon">
+                    <i class="fas fa-undo"></i>
+                </div>
+                <h4>60-DAY RETURN POLICY</h4>
+                <p>Shop with confidence knowing you have up to 60 days to return any product, hassle-free.</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">
+                    <i class="fas fa-shipping-fast"></i>
+                </div>
+                <h4>FREE SHIPPING</h4>
+                <p>Enjoy fast, free shipping on all orders with no minimum purchase required.</p>
+            </div>
+            <div class="newsletter">
+                <div class="newsletter-header">
+                    <h4>Newsletter Sign Up</h4>
+                    <p>Get exclusive offers and beauty tips delivered to your inbox</p>
+                </div>
+                <form class="newsletter-form">
+                    <div class="input-group">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit">
+                            <i class="fas fa-paper-plane"></i>
+                            SUBSCRIBE
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <div class="pre-footer-bottom">
+            <div class="footer-col brand">
+                <img src="images/vice-logo.png" alt="GandaNation Logo">
+                <p>Stay connected and discover more by visiting us on our social media channels.</p>
+                <div class="social-icons">
+                    <a href="https://facebook.com/vicecosmetics" target="_blank" class="social-link">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://x.com/vicecosmeticsph" target="_blank" class="social-link">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="https://www.instagram.com/vicecosmeticsph/?hl=en" target="_blank" class="social-link">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Information</h4>
+                <ul>
+                    <li><a href="about.html"><i class="fas fa-info-circle"></i> About Us</a></li>
+                    <li><a href="awards.html"><i class="fas fa-trophy"></i> Awards & Achievements</a></li>
+                    <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Discover</h4>
+                <ul>
+                    <li><a href="products.html?category=eyes"><i class="fas fa-eye"></i> Eyes</a></li>
+                    <li><a href="products.html?category=cheeks"><i class="fas fa-heart"></i> Cheeks</a></li>
+                    <li><a href="products.html?category=lips"><i class="fas fa-kiss-wink-heart"></i> Lips</a></li>
+                    <li><a href="products.html?category=face"><i class="fas fa-user"></i> Face</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Locate Us</h4>
+                <div class="contact-info">
+                    <p><i class="fas fa-map-marker-alt"></i> San Juan City, Metro Manila, Philippines 1500</p>
+                    <p><i class="fas fa-phone"></i> +63 994 277 6354</p>
+                    <p><i class="fas fa-envelope"></i> gandanation@gmail.com</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 GandaNation. All Rights Reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Cookie Policy</a>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="cart.js"></script>
+    <script src="wishlist.js"></script>
+</body>
+</html>

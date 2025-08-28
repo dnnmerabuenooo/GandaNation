@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GandaNation - Premium Beauty & Cosmetics</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="wishlist.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="top-bar">
+            <div class="top-bar-content">
+                <p><i class="fas fa-fire"></i> Summer Sale. up to 40% off.</p>
+                <div class="top-bar-actions">
+                    <a href="tel:+639942776354"><i class="fas fa-phone"></i> +63 994 277 6354</a>
+                    <a href="mailto:gandanation@gmail.com"><i class="fas fa-envelope"></i> gandanation@gmail.com</a>
+                </div>
+            </div>
+        </div>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="images/vice-logo.png" alt="GandaNation Logo">
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="products.html">Products</a></li>
+                <li><a href="arrivals.html">New Arrivals</a></li>
+                <li><a href="collections.html">Collections</a></li>
+            </ul>   
+            <div class="nav-icons">
+                <a href="https://facebook.com/vicecosmetics/" target="_blank" class="social-link">
+                    <i class="fab fa-facebook-f social-icon"></i>
+                </a>
+                <a href="https://x.com/vicecosmeticsph" target="_blank" class="social-link">
+                    <i class="fab fa-twitter social-icon"></i>
+                </a>
+                <a href="https://www.instagram.com/vicecosmeticsph/?hl=en" target="_blank" class="social-link">
+                    <i class="fab fa-instagram social-icon"></i>
+                </a>
+                <a href="cart.html" class="cart-link">
+                    <i class="fas fa-shopping-cart cart-icon" id="cartIcon"></i>
+                    <span class="cart-count">0</span>
+                </a>
+                <a href="wishlist.html" class="wishlist-icon">
+                    <i class="fas fa-heart"></i>
+                    <span class="wishlist-count">0</span>
+                </a>
+                <div class="user-dropdown">
+                    <a href="#" id="userIcon"><i class="fas fa-user user-icon"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="profile.html"><i class="fas fa-user-circle"></i> Profile</a>
+                        <a href="login.html"><i class="fas fa-sign-in-alt"></i> Log In</a>
+                        <a href="register.html"><i class="fas fa-user-plus"></i> Register</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <script>
+        const userDropdown = document.querySelector('.user-dropdown');
+        const userIcon = document.getElementById('userIcon');
+
+        userIcon.addEventListener('click', (e) => {
+            e.preventDefault();
+            userDropdown.classList.toggle('active');
+        });
+
+        document.addEventListener('click', (e) => {
+            if (!userDropdown.contains(e.target)) {
+                userDropdown.classList.remove('active');
+            }
+        });
+    </script>
+
+    <main>
+        <!-- Enhanced Hero Section -->
+        <section class="hero">
+            <div class="hero-background">
+                <div class="floating-elements">
+                    <div class="floating-shape"></div>
+                    <div class="floating-shape"></div>
+                    <div class="floating-shape"></div>
+                </div>
+            </div>
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="hero-badge">
+                        <i class="fas fa-star"></i>
+                        <span>Premium Collection</span>
+                    </div>
+                    <h1>The Endlezz Collection</h1>
+                    <p>Get ready to obsess! Vice Cosmetics' Endlezz Collection is here with an unstoppable lineup of shades and formulas designed to last all day.</p>
+                    <div class="hero-buttons">
+                        <button class="btn-primary">
+                            <i class="fas fa-shopping-bag"></i>
+                            Shop The Collection
+                        </button>
+                        <button class="btn-secondary">
+                            <i class="fas fa-play"></i>
+                            Watch Video
+                        </button>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-number">50K+</span>
+                            <span class="stat-label">Happy Customers</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">100+</span>
+                            <span class="stat-label">Products</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">4.9★</span>
+                            <span class="stat-label">Rating</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-container">
+                        <img src="images/endlezz.png" alt="Endlezz Collection">
+                        <div class="image-overlay">
+                            <div class="floating-card">
+                                <i class="fas fa-heart"></i>
+                                <span>Best Seller</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Enhanced Latest Collection Section -->
+        <section class="latest-collection">
+            <div class="section-header">
+                <div class="header-content">
+                    <h2>Latest Collection</h2>
+                    <p>Discover our newest arrivals and trending products</p>
+                </div>
+                <div class="header-decoration">
+                    <div class="decoration-line"></div>
+                    <i class="fas fa-sparkles"></i>
+                    <div class="decoration-line"></div>
+                </div>
+            </div>
+            <div class="collection-grid">
+                <div class="collection-item">
+                    <div class="item-image">
+                        <img src="images/latest1.png" alt="BT21 Collection">
+                        <div class="item-overlay">
+                            <button class="quick-view-btn">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="wishlist-btn">
+                                <i class="fas fa-heart"></i>
+                            </button>
+                        </div>
+                        <div class="item-badge">New</div>
+                    </div>
+                    <div class="item-info">
+                        <h3>BT21 Collection</h3>
+                        <p class="item-description">Trendy lip tints with long-lasting color</p>
+                        <div class="item-price">
+                            <span class="price">PHP149.50</span>
+                            <span class="original-price">PHP199.00</span>
+                        </div>
+                        <button class="add-to-cart-btn">
+                            <i class="fas fa-shopping-cart"></i>
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="collection-item">
+                    <div class="item-image">
+                        <img src="images/latest2.png" alt="Good Vibes Collection">
+                        <div class="item-overlay">
+                            <button class="quick-view-btn">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="wishlist-btn">
+                                <i class="fas fa-heart"></i>
+                            </button>
+                        </div>
+                        <div class="item-badge sale">Sale</div>
+                    </div>
+                    <div class="item-info">
+                        <h3>Good Vibes Collection</h3>
+                        <p class="item-description">Vibrant blushes for a natural glow</p>
+                        <div class="item-price">
+                            <span class="price">PHP89.99</span>
+                            <span class="original-price">PHP120.00</span>
+                        </div>
+                        <button class="add-to-cart-btn">
+                            <i class="fas fa-shopping-cart"></i>
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="collection-item">
+                    <div class="item-image">
+                        <img src="images/latest3.png" alt="Gandoll Brow Collection">
+                        <div class="item-overlay">
+                            <button class="quick-view-btn">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="wishlist-btn">
+                                <i class="fas fa-heart"></i>
+                            </button>
+                        </div>
+                        <div class="item-badge hot">Hot</div>
+                    </div>
+                    <div class="item-info">
+                        <h3>Gandoll Brow Collection</h3>
+                        <p class="item-description">Precision brow pencils for perfect arches</p>
+                        <div class="item-price">
+                            <span class="price">PHP199.99</span>
+                        </div>
+                        <button class="add-to-cart-btn">
+                            <i class="fas fa-shopping-cart"></i>
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="collection-item">
+                    <div class="item-image">
+                        <img src="images/latest4.png" alt="Phenomenal Liquid Collection">
+                        <div class="item-overlay">
+                            <button class="quick-view-btn">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="wishlist-btn">
+                                <i class="fas fa-heart"></i>
+                            </button>
+                        </div>
+                        <div class="item-badge">Limited</div>
+                    </div>
+                    <div class="item-info">
+                        <h3>Phenomenal Liquid Collection</h3>
+                        <p class="item-description">Liquid lipsticks with intense pigmentation</p>
+                        <div class="item-price">
+                            <span class="price">PHP72.50</span>
+                            <span class="original-price">PHP95.00</span>
+                        </div>
+                        <button class="add-to-cart-btn">
+                            <i class="fas fa-shopping-cart"></i>
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="section-footer">
+                <button class="view-all-btn">
+                    <i class="fas fa-arrow-right"></i>
+                    View All Collections
+                </button>
+            </div>
+        </section>
+
+        <!-- Enhanced New Arrivals Section -->
+        <section class="new-arrivals">
+            <div class="arrivals-background">
+                <div class="background-pattern"></div>
+            </div>
+            <div class="arrivals-content">
+                <div class="new-arrivals-text">
+                    <div class="section-badge">
+                        <i class="fas fa-fire"></i>
+                        <span>Just Launched</span>
+                    </div>
+                    <h2>New Arrivals</h2>
+                    <p>Discover the latest must-have beauty essentials, freshly dropped to keep your look on trend.</p>
+                    <div class="arrivals-features">
+                        <div class="feature">
+                            <i class="fas fa-shipping-fast"></i>
+                            <span>Free Shipping</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>60-Day Returns</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-gem"></i>
+                            <span>Premium Quality</span>
+                        </div>
+                    </div>
+                    <button class="shop-now-btn">
+                        <i class="fas fa-shopping-bag"></i>
+                        Shop The Collection
+                    </button>
+                </div>
+                <div class="new-arrivals-image">
+                    <div class="image-wrapper">
+                        <img src="images/new-arrival.png" alt="New Arrivals">
+                        <div class="image-decoration">
+                            <div class="decoration-circle"></div>
+                            <div class="decoration-circle"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Enhanced Testimonials Section -->
+        <section class="testimonials">
+            <div class="section-header">
+                <h2>What Our Customers Say</h2>
+                <p>Real reviews from real beauty enthusiasts</p>
+            </div>
+            <div class="testimonial-grid">
+                <div class="testimonial-item">
+                    <div class="testimonial-content">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p>"I've been using the hydrating moisturizer from this shop for two weeks now, and I'm so impressed! My skin feels soft, smooth, and refreshed every morning. It's light, non-greasy, and gives me that natural glow I've been looking for."</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="images/anne.png" alt="Anne Curtis Smith">
+                        <div class="author-info">
+                            <h4>Anne Curtis Smith</h4>
+                            <span>Verified Customer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-item">
+                    <div class="testimonial-content">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p>"The lipstick shades I ordered are so stunning! They glide on easily, last all day, and don't dry out my lips. I've received so many compliments whenever I wear them. Definitely my new go-to brand for everyday glam."</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="images/liza.png" alt="Liza Soberano">
+                        <div class="author-info">
+                            <h4>Liza Soberano</h4>
+                            <span>Verified Customer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-item">
+                    <div class="testimonial-content">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p>"I'm really picky with skincare because of my sensitive skin, but the serum I tried here has been amazing. It reduced redness and made my skin feel calmer and healthier in just a few days. Finally, a product that works for me!"</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="images/kathryn.png" alt="Kathryn Bernardo">
+                        <div class="author-info">
+                            <h4>Kathryn Bernardo</h4>
+                            <span>Verified Customer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-item">
+                    <div class="testimonial-content">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p>"I purchased the full skincare set as a treat for myself, and it's honestly one of the best decisions I've made. From the gentle cleanser to the night cream, every product feels luxurious and smells so refreshing. Highly recommended!"</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="images/nadine.png" alt="Nadine Lustre">
+                        <div class="author-info">
+                            <h4>Nadine Lustre</h4>
+                            <span>Verified Customer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-item">
+                    <div class="testimonial-content">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p>"The lipsticks are absolutely stunning—the colors are rich, long-lasting, and don't dry out my lips. I love how versatile the shades are, perfect for both everyday wear and special occasions. Definitely a must-have!"</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="images/bela.png" alt="Bela Padilla">
+                        <div class="author-info">
+                            <h4>Bela Padilla</h4>
+                            <span>Verified Customer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-item">
+                    <div class="testimonial-content">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p>"I was so impressed with the foundation—it blends seamlessly and gives me a natural, flawless look without feeling heavy. Pairing it with the blush from the same line really completes my everyday glam. I finally found my go-to brand!"</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="images/angel.png" alt="Angel Aquino">
+                        <div class="author-info">
+                            <h4>Angel Aquino</h4>
+                            <span>Verified Customer</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Enhanced Special Offer Section -->
+        <section class="special-offer">
+            <div class="offer-background">
+                <div class="background-overlay"></div>
+                <div class="floating-elements">
+                    <div class="floating-star"></div>
+                    <div class="floating-star"></div>
+                    <div class="floating-star"></div>
+                </div>
+            </div>
+            <div class="offer-content">
+                <div class="offer-badge">
+                    <i class="fas fa-percent"></i>
+                    <span>Limited Time</span>
+                </div>
+                <h2>Up to 30% OFF</h2>
+                <p>Don't miss out on our biggest sale of the season. Shop now and save big on your favorite beauty essentials.</p>
+                <div class="countdown-timer">
+                    <div class="timer-item">
+                        <span class="timer-number">02</span>
+                        <span class="timer-label">Days</span>
+                    </div>
+                    <div class="timer-item">
+                        <span class="timer-number">18</span>
+                        <span class="timer-label">Hours</span>
+                    </div>
+                    <div class="timer-item">
+                        <span class="timer-number">45</span>
+                        <span class="timer-label">Minutes</span>
+                    </div>
+                </div>
+                <button class="shop-now-btn">
+                    <i class="fas fa-bolt"></i>
+                    Shop Now
+                </button>
+            </div>
+        </section>
+
+        <!-- Enhanced Blog Section -->
+        <section class="latest-blog">
+            <div class="section-header">
+                <h2>Latest From The Blog</h2>
+                <p>Beauty tips, product reviews, and industry insights</p>
+            </div>
+            <div class="blog-grid">
+                <a href="https://shashstash.blogspot.com/2024/04/cheeky-coral-vice-cosmetics-dew-it-all.html" class="blog-item" target="_blank">
+                    <div class="blog-image">
+                        <img src="images/blog1.png" alt="Blog Post 1">
+                        <div class="blog-overlay">
+                            <i class="fas fa-external-link-alt"></i>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Product Review</span>
+                            <span class="blog-date">April 2024</span>
+                        </div>
+                        <h3>Cheeky Coral: Vice Cosmetics Dew It All Liquid Blush in Always Fresh</h3>
+                        <p>This detailed review highlights the Dew It All Liquid Blush—a creamy, dewy liquid blush perfect for cheeks, lids, and lips. The shade "Always Fresh" delivers a muted coral flush that's buildable and blends easily, leaving a natural glow...</p>
+                        <div class="blog-footer">
+                            <span class="read-more">Read More</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                    </div>
+                </a>
+                <a href="https://girlbehindglasses.wordpress.com/2023/07/09/vice-cosmetics-on-the-daily-snap-stix-and-wonder-woman-paradise-bronzer-review/" class="blog-item" target="_blank">
+                    <div class="blog-image">
+                        <img src="images/blog2.png" alt="Blog Post 2">
+                        <div class="blog-overlay">
+                            <i class="fas fa-external-link-alt"></i>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Product Review</span>
+                            <span class="blog-date">July 2023</span>
+                        </div>
+                        <h3>On The Daily Snap Stix & Wonder Woman Paradise Bronzer</h3>
+                        <p>The review covers two standout products: the On The Daily Snap Stix, described as soft, pigmented, and easy to blend with long-lasting wear; and the Wonder Woman Paradise Bronzer, a finely-milled warm bronzer with a subtle rose-gold detail in the center that adds buildable warmth and glow.</p>
+                        <div class="blog-footer">
+                            <span class="read-more">Read More</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                    </div>
+                </a>
+                <a href="https://www.pinaybeautyandstyle.com/2018/12/vice-cosmetics-velvet-lip-kit-review.html" class="blog-item" target="_blank">
+                    <div class="blog-image">
+                        <img src="images/blog3.png" alt="Blog Post 3">
+                        <div class="blog-overlay">
+                            <i class="fas fa-external-link-alt"></i>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Product Review</span>
+                            <span class="blog-date">December 2018</span>
+                        </div>
+                        <h3>Vice Cosmetics Velvet Lip Kit Review and Swatches</h3>
+                        <p>The post highlights how the lip liner has been reformulated, describing it as smooth, creamy, pigmented, and non-breakable—an improvement over earlier versions. It's a detailed, blog-style review that aligns well with product quality insights.</p>
+                        <div class="blog-footer">
+                            <span class="read-more">Read More</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="section-footer">
+                <button class="view-all-btn">
+                    <i class="fas fa-newspaper"></i>
+                    View All Articles
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Enhanced Pre-Footer Section -->
+    <section class="pre-footer">
+        <div class="pre-footer-top">
+            <div class="feature">
+                <div class="feature-icon">
+                    <i class="fas fa-undo"></i>
+                </div>
+                <h4>60-DAY RETURN POLICY</h4>
+                <p>Shop with confidence knowing you have up to 60 days to return any product, hassle-free.</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">
+                    <i class="fas fa-shipping-fast"></i>
+                </div>
+                <h4>FREE SHIPPING</h4>
+                <p>Enjoy fast, free shipping on all orders with no minimum purchase required.</p>
+            </div>
+            <div class="newsletter">
+                <div class="newsletter-header">
+                    <h4>Newsletter Sign Up</h4>
+                    <p>Get exclusive offers and beauty tips delivered to your inbox</p>
+                </div>
+                <form class="newsletter-form">
+                    <div class="input-group">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit">
+                            <i class="fas fa-paper-plane"></i>
+                            SUBSCRIBE
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <div class="pre-footer-bottom">
+            <div class="footer-col brand">
+                <img src="images/vice-logo.png" alt="GandaNation Logo">
+                <p>Stay connected and discover more by visiting us on our social media channels.</p>
+                <div class="social-icons">
+                    <a href="https://facebook.com/vicecosmetics" target="_blank" class="social-link">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://x.com/vicecosmeticsph" target="_blank" class="social-link">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="https://www.instagram.com/vicecosmeticsph/?hl=en" target="_blank" class="social-link">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Information</h4>
+                <ul>
+                    <li><a href="about.html"><i class="fas fa-info-circle"></i> About Us</a></li>
+                    <li><a href="awards.html"><i class="fas fa-trophy"></i> Awards & Achievements</a></li>
+                    <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Discover</h4>
+                <ul>
+                    <li><a href="products.html?category=eyes"><i class="fas fa-eye"></i> Eyes</a></li>
+                    <li><a href="products.html?category=cheeks"><i class="fas fa-heart"></i> Cheeks</a></li>
+                    <li><a href="products.html?category=lips"><i class="fas fa-kiss-wink-heart"></i> Lips</a></li>
+                    <li><a href="products.html?category=face"><i class="fas fa-user"></i> Face</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Locate Us</h4>
+                <div class="contact-info">
+                    <p><i class="fas fa-map-marker-alt"></i> San Juan City, Metro Manila, Philippines 1500</p>
+                    <p><i class="fas fa-phone"></i> +63 994 277 6354</p>
+                    <p><i class="fas fa-envelope"></i> gandanation@gmail.com</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 GandaNation. All Rights Reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Cookie Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="cart.js"></script>
+    <script src="wishlist.js"></script>
+</body>
+</html>

@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | GandaNation - Premium Beauty & Cosmetics</title>
+    <link rel="stylesheet" href="products.css">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="wishlist.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="top-bar">
+            <div class="top-bar-content">
+                <p><i class="fas fa-fire"></i> Summer Sale. up to 40% off.</p>
+                <div class="top-bar-actions">
+                    <a href="tel:+639942776354"><i class="fas fa-phone"></i> +63 994 277 6354</a>
+                    <a href="mailto:gandanation@gmail.com"><i class="fas fa-envelope"></i> gandanation@gmail.com</a>
+                </div>
+            </div>
+        </div>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="images/vice-logo.png" alt="GandaNation Logo">
+                </a>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="products.html">Products</a></li>
+                <li><a href="arrivals.html">New Arrivals</a></li>
+                <li><a href="collections.html">Collections</a></li>
+            </ul>
+            <div class="nav-icons">
+                <a href="https://facebook.com/vicecosmetics/" target="_blank" class="social-link">
+                    <i class="fab fa-facebook-f social-icon"></i>
+                </a>
+                <a href="https://x.com/vicecosmeticsph" target="_blank" class="social-link">
+                    <i class="fab fa-twitter social-icon"></i>
+                </a>
+                <a href="https://www.instagram.com/vicecosmeticsph/?hl=en" target="_blank" class="social-link">
+                    <i class="fab fa-instagram social-icon"></i>
+                </a>
+                <a href="cart.html" class="cart-link">
+                    <i class="fas fa-shopping-cart cart-icon" id="cartIcon"></i>
+                    <span class="cart-count">0</span>
+                </a>
+                <a href="wishlist.html" class="wishlist-icon">
+                    <i class="fas fa-heart"></i>
+                    <span class="wishlist-count">0</span>
+                </a>
+                <div class="user-dropdown">
+                    <a href="#" id="userIcon"><i class="fas fa-user user-icon"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="profile.html"><i class="fas fa-user-circle"></i> Profile</a>
+                        <a href="login.html"><i class="fas fa-sign-in-alt"></i> Log In</a>
+                        <a href="register.html"><i class="fas fa-user-plus"></i> Register</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <script>
+        const userDropdown = document.querySelector('.user-dropdown');
+        const userIcon = document.getElementById('userIcon');
+        userIcon && userIcon.addEventListener('click', (e) => {
+            e.preventDefault();
+            userDropdown.classList.toggle('active');
+        });
+        document.addEventListener('click', (e) => {
+            if (userDropdown && !userDropdown.contains(e.target)) {
+                userDropdown.classList.remove('active');
+            }
+        });
+    </script>
+
+    <main class="products-page">
+        <section class="products-hero">
+            <h1>All Products</h1>
+            <p>Explore our bestsellers and new arrivals. Find your perfect match.</p>
+        </section>
+
+        <!-- Filter Section -->
+        <section class="filter-section">
+            <div class="filter-container">
+                <!-- Search Bar -->
+                <div class="search-filter">
+                    <input type="text" id="searchInput" placeholder="Search products..." class="search-input">
+                    <i class="fas fa-search search-icon"></i>
+                </div>
+
+                <!-- Category Filters -->
+                <div class="category-filters">
+                    <h3>Categories</h3>
+                    <div class="filter-buttons">
+                        <button class="filter-btn active" data-category="all">All</button>
+                        <button class="filter-btn" data-category="eyes">Eyes</button>
+                        <button class="filter-btn" data-category="cheeks">Cheeks</button>
+                        <button class="filter-btn" data-category="lips">Lips</button>
+                        <button class="filter-btn" data-category="face">Face</button>
+                    </div>
+                </div>
+
+                <!-- Price Range Filter and Clear Filters -->
+                <div class="price-clear-container">
+                    <div class="price-filter">
+                        <h3>Price Range</h3>
+                        <div class="price-inputs">
+                            <input type="number" id="minPrice" placeholder="Min" class="price-input">
+                            <span class="price-separator">-</span>
+                            <input type="number" id="maxPrice" placeholder="Max" class="price-input">
+                            <button id="applyPrice" class="apply-btn">Apply</button>
+                        </div>
+                    </div>
+
+                    <div class="clear-filters">
+                        <button id="clearFilters" class="clear-btn">
+                            <i class="fas fa-times"></i> Clear All Filters
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Results Counter -->
+            <div class="results-info">
+                <span id="resultsCount">6 products found</span>
+            </div>
+        </section>
+
+        <section class="products-grid" id="productsGrid">
+            <article class="product-card" data-category="lips" data-price="149.50" data-name="BT21 Lip Tint – TATA">
+                <button class="wishlist-btn" onclick="toggleWishlist(1)" id="wishlist-btn-1">
+                    <i class="fas fa-heart"></i>
+                </button>
+                <img src="images/latest1.png" alt="BT21 Lip Tint – TATA">
+                <div class="card-body">
+                    <h3>BT21 Lip Tint – TATA</h3>
+                    <p>Lightweight gel tint with juicy payoff and comfy wear. Stain that lasts.</p>
+                    <div class="price-row">
+                        <span class="price">PHP149.50</span>
+                        <button class="add-btn" onclick="addToCart(1)">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+            <article class="product-card" data-category="cheeks" data-price="89.99" data-name="Good Vibes Blush – Coral Crush">
+                <button class="wishlist-btn" onclick="toggleWishlist(2)" id="wishlist-btn-2">
+                    <i class="fas fa-heart"></i>
+                </button>
+                <img src="images/latest2.png" alt="Good Vibes Blush – Coral Crush">
+                <div class="card-body">
+                    <h3>Good Vibes Blush – Coral Crush</h3>
+                    <p>Silky powder blush that blends seamlessly for a healthy, sun-kissed flush.</p>
+                    <div class="price-row">
+                        <span class="price">PHP89.99</span>
+                        <button class="add-btn" onclick="addToCart(2)">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+            <article class="product-card" data-category="eyes" data-price="199.99" data-name="Gandoll Brow Pencil – Deep Brown">
+                <button class="wishlist-btn" onclick="toggleWishlist(3)" id="wishlist-btn-3">
+                    <i class="fas fa-heart"></i>
+                </button>
+                <img src="images/latest3.png" alt="Gandoll Brow Pencil – Deep Brown">
+                <div class="card-body">
+                    <h3>Gandoll Brow Pencil – Deep Brown</h3>
+                    <p>Micro-precise tip for hair-like strokes. Smudge-proof with all-day hold.</p>
+                    <div class="price-row">
+                        <span class="price">PHP199.99</span>
+                        <button class="add-btn" onclick="addToCart(3)">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+            <article class="product-card" data-category="lips" data-price="72.50" data-name="Phenomenal Liquid Lipstick – Kering-Keri">
+                <button class="wishlist-btn" onclick="toggleWishlist(4)" id="wishlist-btn-4">
+                    <i class="fas fa-heart"></i>
+                </button>
+                <img src="images/latest4.png" alt="Phenomenal Liquid Lipstick – Kering-Keri">
+                <div class="card-body">
+                    <h3>Phenomenal Liquid Lipstick – Kering-Keri</h3>
+                    <p>Soft matte liquid lipstick with intense color and lightweight feel.</p>
+                    <div class="price-row">
+                        <span class="price">PHP72.50</span>
+                        <button class="add-btn" onclick="addToCart(4)">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="face" data-price="299.00" data-name="Endlezz Highlighter – Moonbeam">
+                <button class="wishlist-btn" onclick="toggleWishlist(5)" id="wishlist-btn-5">
+                    <i class="fas fa-heart"></i>
+                </button>
+                <img src="images/new-arrival.png" alt="Endlezz Highlighter – Moonbeam">
+                <div class="card-body">
+                    <h3>Endlezz Highlighter – Moonbeam</h3>
+                    <p>Butter-soft highlighter with glass-skin sheen. Buildable and blendable.</p>
+                    <div class="price-row">
+                        <span class="price">PHP299.00</span>
+                        <button class="add-btn" onclick="addToCart(5)">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+            <article class="product-card" data-category="lips" data-price="259.00" data-name="Vice Velvet Lip Kit – Beso">
+                <button class="wishlist-btn" onclick="toggleWishlist(6)" id="wishlist-btn-6">
+                    <i class="fas fa-heart"></i>
+                </button>
+                <img src="images/special-offer.png" alt="Vice Velvet Lip Kit – Beso">
+                <div class="card-body">
+                    <h3>Vice Velvet Lip Kit – Beso</h3>
+                    <p>Creamy velvet lip with matching liner for full, plush-looking lips.</p>
+                    <div class="price-row">
+                        <span class="price">PHP259.00</span>
+                        <button class="add-btn" onclick="addToCart(6)">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <!-- No Results Message -->
+        <div id="noResults" class="no-results" style="display: none;">
+            <i class="fas fa-search"></i>
+            <h3>No products found</h3>
+            <p>Try adjusting your filters or search terms</p>
+        </div>
+    </main>
+
+    <!-- Enhanced Pre-Footer Section -->
+    <section class="pre-footer">
+        <div class="pre-footer-top">
+            <div class="feature">
+                <div class="feature-icon">
+                    <i class="fas fa-undo"></i>
+                </div>
+                <h4>60-DAY RETURN POLICY</h4>
+                <p>Shop with confidence knowing you have up to 60 days to return any product, hassle-free.</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">
+                    <i class="fas fa-shipping-fast"></i>
+                </div>
+                <h4>FREE SHIPPING</h4>
+                <p>Enjoy fast, free shipping on all orders with no minimum purchase required.</p>
+            </div>
+            <div class="newsletter">
+                <div class="newsletter-header">
+                    <h4>Newsletter Sign Up</h4>
+                    <p>Get exclusive offers and beauty tips delivered to your inbox</p>
+                </div>
+                <form class="newsletter-form">
+                    <div class="input-group">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit">
+                            <i class="fas fa-paper-plane"></i>
+                            SUBSCRIBE
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <div class="pre-footer-bottom">
+            <div class="footer-col brand">
+                <img src="images/vice-logo.png" alt="GandaNation Logo">
+                <p>Stay connected and discover more by visiting us on our social media channels.</p>
+                <div class="social-icons">
+                    <a href="https://facebook.com/vicecosmetics" target="_blank" class="social-link">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://x.com/vicecosmeticsph" target="_blank" class="social-link">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="https://www.instagram.com/vicecosmeticsph/?hl=en" target="_blank" class="social-link">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Information</h4>
+                <ul>
+                    <li><a href="about.html"><i class="fas fa-info-circle"></i> About Us</a></li>
+                    <li><a href="awards.html"><i class="fas fa-trophy"></i> Awards & Achievements</a></li>
+                    <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Discover</h4>
+                <ul>
+                    <li><a href="products.html?category=eyes"><i class="fas fa-eye"></i> Eyes</a></li>
+                    <li><a href="products.html?category=cheeks"><i class="fas fa-heart"></i> Cheeks</a></li>
+                    <li><a href="products.html?category=lips"><i class="fas fa-kiss-wink-heart"></i> Lips</a></li>
+                    <li><a href="products.html?category=face"><i class="fas fa-user"></i> Face</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Locate Us</h4>
+                <div class="contact-info">
+                    <p><i class="fas fa-map-marker-alt"></i> San Juan City, Metro Manila, Philippines 1500</p>
+                    <p><i class="fas fa-phone"></i> +63 994 277 6354</p>
+                    <p><i class="fas fa-envelope"></i> gandanation@gmail.com</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 GandaNation. All Rights Reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Cookie Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="cart.js"></script>
+    <script src="wishlist.js"></script>
+
+    <!-- Filter System JavaScript -->
+    <script>
+        // Filter system functionality
+        class ProductFilter {
+            constructor() {
+                this.products = document.querySelectorAll('.product-card');
+                this.searchInput = document.getElementById('searchInput');
+                this.categoryButtons = document.querySelectorAll('.filter-btn');
+                this.minPriceInput = document.getElementById('minPrice');
+                this.maxPriceInput = document.getElementById('maxPrice');
+                this.applyPriceBtn = document.getElementById('applyPrice');
+                this.clearFiltersBtn = document.getElementById('clearFilters');
+                this.resultsCount = document.getElementById('resultsCount');
+                this.noResults = document.getElementById('noResults');
+                this.productsGrid = document.getElementById('productsGrid');
+
+                this.currentFilters = {
+                    search: '',
+                    category: 'all',
+                    minPrice: null,
+                    maxPrice: null
+                };
+
+                this.init();
+            }
+
+            init() {
+                this.bindEvents();
+                this.updateResultsCount();
+            }
+
+            bindEvents() {
+                // Search functionality
+                this.searchInput.addEventListener('input', (e) => {
+                    this.currentFilters.search = e.target.value.toLowerCase();
+                    this.filterProducts();
+                });
+
+                // Category filter
+                this.categoryButtons.forEach(btn => {
+                    btn.addEventListener('click', (e) => {
+                        this.categoryButtons.forEach(b => b.classList.remove('active'));
+                        e.target.classList.add('active');
+                        this.currentFilters.category = e.target.dataset.category;
+                        this.filterProducts();
+                    });
+                });
+
+                // Price filter
+                this.applyPriceBtn.addEventListener('click', () => {
+                    this.currentFilters.minPrice = this.minPriceInput.value ? parseFloat(this.minPriceInput.value) : null;
+                    this.currentFilters.maxPrice = this.maxPriceInput.value ? parseFloat(this.maxPriceInput.value) : null;
+                    this.filterProducts();
+                });
+
+                // Clear filters
+                this.clearFiltersBtn.addEventListener('click', () => {
+                    this.clearAllFilters();
+                });
+
+                // Enter key for price inputs
+                this.minPriceInput.addEventListener('keypress', (e) => {
+                    if (e.key === 'Enter') this.applyPriceBtn.click();
+                });
+                this.maxPriceInput.addEventListener('keypress', (e) => {
+                    if (e.key === 'Enter') this.applyPriceBtn.click();
+                });
+            }
+
+            filterProducts() {
+                let visibleCount = 0;
+
+                this.products.forEach(product => {
+                    const shouldShow = this.shouldShowProduct(product);
+                    product.style.display = shouldShow ? 'block' : 'none';
+                    if (shouldShow) visibleCount++;
+                });
+
+                this.updateResultsCount(visibleCount);
+                this.toggleNoResults(visibleCount === 0);
+            }
+
+            shouldShowProduct(product) {
+                const productName = product.dataset.name.toLowerCase();
+                const productCategory = product.dataset.category;
+                const productPrice = parseFloat(product.dataset.price);
+
+                // Search filter
+                if (this.currentFilters.search && !productName.includes(this.currentFilters.search)) {
+                    return false;
+                }
+
+                // Category filter
+                if (this.currentFilters.category !== 'all' && productCategory !== this.currentFilters.category) {
+                    return false;
+                }
+
+                // Price filter
+                if (this.currentFilters.minPrice !== null && productPrice < this.currentFilters.minPrice) {
+                    return false;
+                }
+                if (this.currentFilters.maxPrice !== null && productPrice > this.currentFilters.maxPrice) {
+                    return false;
+                }
+
+                return true;
+            }
+
+            updateResultsCount(count = null) {
+                if (count === null) {
+                    count = this.products.length;
+                }
+                this.resultsCount.textContent = `${count} product${count !== 1 ? 's' : ''} found`;
+            }
+
+            toggleNoResults(show) {
+                this.noResults.style.display = show ? 'block' : 'none';
+                this.productsGrid.style.display = show ? 'none' : 'grid';
+            }
+
+            clearAllFilters() {
+                // Reset search
+                this.searchInput.value = '';
+                this.currentFilters.search = '';
+
+                // Reset category
+                this.categoryButtons.forEach(btn => btn.classList.remove('active'));
+                document.querySelector('[data-category="all"]').classList.add('active');
+                this.currentFilters.category = 'all';
+
+                // Reset price
+                this.minPriceInput.value = '';
+                this.maxPriceInput.value = '';
+                this.currentFilters.minPrice = null;
+                this.currentFilters.maxPrice = null;
+
+                // Show all products
+                this.filterProducts();
+            }
+        }
+
+        // Initialize filter system when DOM is loaded
+        document.addEventListener('DOMContentLoaded', () => {
+            const filter = new ProductFilter();
+            
+            // Check for URL parameters and apply filters
+            const urlParams = new URLSearchParams(window.location.search);
+            const categoryParam = urlParams.get('category');
+            
+            if (categoryParam) {
+                // Find and click the appropriate category button
+                const categoryButton = document.querySelector(`[data-category="${categoryParam}"]`);
+                if (categoryButton) {
+                    // Remove active class from all buttons
+                    document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));
+                    // Add active class to the target button
+                    categoryButton.classList.add('active');
+                    // Update the filter
+                    filter.currentFilters.category = categoryParam;
+                    filter.filterProducts();
+                }
+            }
+        });
+    </script>
+</body>
+</html>
+

@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - GandaNation</title>
+  <link rel="stylesheet" href="about.css">
+  <link rel="stylesheet" href="index.css">
+  <link rel="stylesheet" href="wishlist.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+
+<body>
+
+  <header>
+    <div class="top-bar">
+        <div class="top-bar-content">
+            <p><i class="fas fa-fire"></i> Summer Sale. up to 40% off.</p>
+            <div class="top-bar-actions">
+                <a href="tel:+639942776354"><i class="fas fa-phone"></i> +63 994 277 6354</a>
+                <a href="mailto:gandanation@gmail.com"><i class="fas fa-envelope"></i> gandanation@gmail.com</a>
+            </div>
+        </div>
+    </div>
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index.html">
+                <img src="images/vice-logo.png" alt="GandaNation Logo">
+            </a>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="products.html">Products</a></li>
+            <li><a href="arrivals.html">New Arrivals</a></li>
+            <li><a href="collections.html">Collections</a></li>
+        </ul>
+        <div class="nav-icons">
+            <a href="https://facebook.com/vicecosmetics/" target="_blank" class="social-link">
+                <i class="fab fa-facebook-f social-icon"></i>
+            </a>
+            <a href="https://x.com/vicecosmeticsph" target="_blank" class="social-link">
+                <i class="fab fa-twitter social-icon"></i>
+            </a>
+            <a href="https://www.instagram.com/vicecosmeticsph/?hl=en" target="_blank" class="social-link">
+                <i class="fab fa-instagram social-icon"></i>
+            </a>
+            <a href="cart.html" class="cart-link">
+                <i class="fas fa-shopping-cart cart-icon" id="cartIcon"></i>
+                <span class="cart-count">0</span>
+            </a>
+            <a href="wishlist.html" class="wishlist-icon">
+                <i class="fas fa-heart"></i>
+                <span class="wishlist-count">0</span>
+            </a>
+            <div class="user-dropdown">
+                <a href="#" id="userIcon"><i class="fas fa-user user-icon"></i></a>
+                <div class="dropdown-menu">
+                    <a href="profile.html"><i class="fas fa-user-circle"></i> Profile</a>
+                    <a href="login.html"><i class="fas fa-sign-in-alt"></i> Log In</a>
+                    <a href="register.html"><i class="fas fa-user-plus"></i> Register</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<script>
+    const userDropdown = document.querySelector('.user-dropdown');
+    const userIcon = document.getElementById('userIcon');
+    userIcon && userIcon.addEventListener('click', (e) => {
+        e.preventDefault();
+        userDropdown.classList.toggle('active');
+    });
+    document.addEventListener('click', (e) => {
+        if (userDropdown && !userDropdown.contains(e.target)) {
+            userDropdown.classList.remove('active');
+        }
+    });
+</script>
+
+  <main>
+    <div class="about-wrapper">
+      <div class="about-hero">
+        <div class="hero-content">
+          <div class="logo-section">
+            <img src="images/vice-logo.png" alt="GandaNation Logo" class="hero-logo">
+          </div>
+          <h1>Our Story</h1>
+          <p class="hero-subtitle">Discover the journey of GandaNation - where beauty meets inclusivity</p>
+        </div>
+      </div>
+
+      <section class="about-container">
+        <div class="about-content">
+          <div class="about-text">
+            <div class="text-section">
+              <h2>About GandaNation</h2>
+              <p>
+                <strong>GandaNation</strong> is a record-breaking, Filipino-based beauty brand founded in 2017. 
+                Since its launch, the brand has stood out for offering <strong>high-performance, cruelty-free, and 
+                affordable cosmetics</strong> designed for all genders, ages, and skin tones. Built on the advocacy of 
+                <strong>#GandaForAll</strong>, GandaNation champions inclusivity and self-expression, making beauty 
+                accessible to everyone regardless of background.
+              </p>
+            </div>
+
+            <div class="text-section">
+              <h3>Our Mission</h3>
+              <p>
+                The brand's diverse product line ranges from lipsticks and liquid lipsticks to cheek products, 
+                foundations, and skincare essentials. With a strong presence both in physical stores and online, 
+                GandaNation has embraced the digital age by using social media platforms such as <em>TikTok</em> 
+                to connect with its audience. In recognition of its innovation and impact, the brand was honored at 
+                the <strong>2025 MEGA Beauty Awards</strong>, solidifying its reputation as one of the leading names 
+                in the beauty industry.
+              </p>
+            </div>
+
+            <div class="text-section">
+              <h3>Our Commitment</h3>
+              <p>
+                More than just a cosmetics line, GandaNation continues to inspire Filipinos with products that are 
+                not only budget-friendly but also kind to animals, staying true to its <strong>cruelty-free commitment</strong>. 
+                By balancing quality, accessibility, and inclusivity, the brand remains dedicated to being every user's 
+                "ride or die for life," as it evolves alongside the needs of the ever-changing beauty community.
+              </p>
+            </div>
+
+            <div class="features-section">
+              <h3>Key Characteristics</h3>
+              <div class="features-grid">
+                <div class="feature-card">
+                  <div class="feature-icon">
+                    <i class="fas fa-flag"></i>
+                  </div>
+                  <div class="feature-content">
+                    <h4>Filipino Brand</h4>
+                    <p>Launched in September 2017, proudly Pinoy.</p>
+                  </div>
+                </div>
+
+                <div class="feature-card">
+                  <div class="feature-icon">
+                    <i class="fas fa-heart"></i>
+                  </div>
+                  <div class="feature-content">
+                    <h4>#GandaForAll</h4>
+                    <p>Promotes beauty for everyone, regardless of gender, age, or skin color.</p>
+                  </div>
+                </div>
+
+                <div class="feature-card">
+                  <div class="feature-icon">
+                    <i class="fas fa-star"></i>
+                  </div>
+                  <div class="feature-content">
+                    <h4>High-Performance & Accessible</h4>
+                    <p>Delivers quality and affordability.</p>
+                  </div>
+                </div>
+
+                <div class="feature-card">
+                  <div class="feature-icon">
+                    <i class="fas fa-leaf"></i>
+                  </div>
+                  <div class="feature-content">
+                    <h4>Cruelty-Free</h4>
+                    <p>No animal testing in any of its products or ingredients.</p>
+                  </div>
+                </div>
+
+                <div class="feature-card">
+                  <div class="feature-icon">
+                    <i class="fas fa-palette"></i>
+                  </div>
+                  <div class="feature-content">
+                    <h4>Product Range</h4>
+                    <p>Lipsticks, liquid lipsticks, cheek products, foundations, and skincare.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="reference-section">
+              <p class="reference">
+                Reference: <a href="https://www.bworldonline.com/arts-and-leisure/2025/08/18/691981/vice-cosmetics-a-brand-that-wants-to-be-your-ride-or-die-for-life/?amp" target="_blank">
+                BusinessWorld Online – GandaNation: A Brand That Wants to Be Your Ride or Die for Life
+                </a>
+              </p>
+            </div>
+          </div>
+
+          <div class="about-gallery">
+            <div class="gallery-grid">
+              <div class="gallery-item">
+                <img src="images/vice.png" alt="GandaNation">
+                <div class="gallery-overlay">
+                  <i class="fas fa-sparkles"></i>
+                </div>
+              </div>
+              <div class="gallery-item">
+                <img src="images/vicee.png" alt="GandaNation">
+                <div class="gallery-overlay">
+                  <i class="fas fa-star"></i>
+                </div>
+              </div>
+              <div class="gallery-item">
+                <img src="images/viceee.png" alt="GandaNation">
+                <div class="gallery-overlay">
+                  <i class="fas fa-heart"></i>
+                </div>
+              </div>
+              <div class="gallery-item">
+                <img src="images/viceeee.png" alt="GandaNation">
+                <div class="gallery-overlay">
+                  <i class="fas fa-diamond"></i>
+                </div>
+              </div>
+              <div class="gallery-item">
+                <img src="images/viceeeee.png" alt="GandaNation">
+                <div class="gallery-overlay">
+                  <i class="fas fa-crown"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div class="about-decoration">
+      <div class="floating-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+        <div class="shape shape-4"></div>
+        <div class="shape shape-5"></div>
+      </div>
+      <div class="beauty-elements">
+        <i class="fas fa-sparkles beauty-icon"></i>
+        <i class="fas fa-star beauty-icon"></i>
+        <i class="fas fa-heart beauty-icon"></i>
+        <i class="fas fa-diamond beauty-icon"></i>
+        <i class="fas fa-crown beauty-icon"></i>
+      </div>
+    </div>
+  </main>
+
+  <section class="pre-footer">
+    <div class="pre-footer-top">
+        <div class="feature">
+            <div class="feature-icon">
+                <i class="fas fa-undo"></i>
+            </div>
+            <h4>60-DAY RETURN POLICY</h4>
+            <p>Shop with confidence knowing you have up to 60 days to return any product, hassle-free.</p>
+        </div>
+        <div class="feature">
+            <div class="feature-icon">
+                <i class="fas fa-shipping-fast"></i>
+            </div>
+            <h4>FREE SHIPPING</h4>
+            <p>Enjoy fast, free shipping on all orders with no minimum purchase required.</p>
+        </div>
+        <div class="newsletter">
+            <div class="newsletter-header">
+                <h4>Newsletter Sign Up</h4>
+                <p>Get exclusive offers and beauty tips delivered to your inbox</p>
+            </div>
+            <form class="newsletter-form">
+                <div class="input-group">
+                    <i class="fas fa-envelope"></i>
+                    <input type="email" placeholder="Your email address" required>
+                    <button type="submit">
+                        <i class="fas fa-paper-plane"></i>
+                        SUBSCRIBE
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div class="pre-footer-bottom">
+        <div class="footer-col brand">
+            <img src="images/vice-logo.png" alt="GandaNation Logo">
+            <p>Stay connected and discover more by visiting us on our social media channels.</p>
+            <div class="social-icons">
+                <a href="https://facebook.com/vicecosmetics" target="_blank" class="social-link">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="https://x.com/vicecosmeticsph" target="_blank" class="social-link">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="https://www.instagram.com/vicecosmeticsph/?hl=en" target="_blank" class="social-link">
+                    <i class="fab fa-instagram"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="footer-col">
+            <h4>Information</h4>
+            <ul>
+                <li><a href="about.html"><i class="fas fa-info-circle"></i> About Us</a></li>
+                <li><a href="awards.html"><i class="fas fa-trophy"></i> Awards & Achievements</a></li>
+                <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact Us</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Discover</h4>
+            <ul>
+                <li><a href="products.html?category=eyes"><i class="fas fa-eye"></i> Eyes</a></li>
+                <li><a href="products.html?category=cheeks"><i class="fas fa-heart"></i> Cheeks</a></li>
+                <li><a href="products.html?category=lips"><i class="fas fa-kiss-wink-heart"></i> Lips</a></li>
+                <li><a href="products.html?category=face"><i class="fas fa-user"></i> Face</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Locate Us</h4>
+            <div class="contact-info">
+                <p><i class="fas fa-map-marker-alt"></i> San Juan City, Metro Manila, Philippines 1500</p>
+                <p><i class="fas fa-phone"></i> +63 994 277 6354</p>
+                <p><i class="fas fa-envelope"></i> gandanation@gmail.com</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="footer-content">
+        <p>&copy; 2025 GandaNation. All Rights Reserved.</p>
+        <div class="footer-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Cookie Policy</a>
+        </div>
+    </div>
+</footer>
+
+    <script src="cart.js"></script>
+    <script src="wishlist.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | GandaNation - Premium Beauty & Cosmetics</title>
+    <link rel="stylesheet" href="login.css">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="top-bar">
+            <div class="top-bar-content">
+                <p><i class="fas fa-fire"></i> Summer Sale. up to 40% off.</p>
+                <div class="top-bar-actions">
+                    <a href="tel:+639942776354"><i class="fas fa-phone"></i> +63 994 277 6354</a>
+                    <a href="mailto:gandanation@gmail.com"><i class="fas fa-envelope"></i> gandanation@gmail.com</a>
+                </div>
+            </div>
+        </div>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="images/vice-logo.png" alt="GandaNation Logo">
+                </a>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="products.html">Products</a></li>
+                <li><a href="arrivals.html">New Arrivals</a></li>
+                <li><a href="collections.html">Collections</a></li>
+            </ul>
+            <div class="nav-icons">
+                <a href="https://facebook.com/vicecosmetics/" target="_blank" class="social-link">
+                    <i class="fab fa-facebook-f social-icon"></i>
+                </a>
+                <a href="https://x.com/vicecosmeticsph" target="_blank" class="social-link">
+                    <i class="fab fa-twitter social-icon"></i>
+                </a>
+                <a href="https://www.instagram.com/vicecosmeticsph/?hl=en" target="_blank" class="social-link">
+                    <i class="fab fa-instagram social-icon"></i>
+                </a>
+                <a href="cart.html" class="cart-link">
+                    <i class="fas fa-shopping-cart cart-icon" id="cartIcon"></i>
+                    <span class="cart-count">0</span>
+                </a>
+                <a href="wishlist.html" class="wishlist-icon">
+                    <i class="fas fa-heart"></i>
+                    <span class="wishlist-count">0</span>
+                </a>
+                <div class="user-dropdown">
+                    <a href="#" id="userIcon"><i class="fas fa-user user-icon"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="profile.html"><i class="fas fa-user-circle"></i> Profile</a>
+                        <a href="login.html"><i class="fas fa-sign-in-alt"></i> Log In</a>
+                        <a href="register.html"><i class="fas fa-user-plus"></i> Register</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <script>
+        const userDropdown = document.querySelector('.user-dropdown');
+        const userIcon = document.getElementById('userIcon');
+        userIcon && userIcon.addEventListener('click', (e) => {
+            e.preventDefault();
+            userDropdown.classList.toggle('active');
+        });
+        document.addEventListener('click', (e) => {
+            if (userDropdown && !userDropdown.contains(e.target)) {
+                userDropdown.classList.remove('active');
+            }
+        });
+    </script>
+
+    <main class="login-page">
+        <div class="login-container">
+            <div class="login-form">
+                <div class="form-header">
+                    <h1>Welcome Back</h1>
+                    <p>Sign in to your account to continue shopping</p>
+                </div>
+                
+                <form id="loginForm">
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <div class="input-group">
+                            <i class="fas fa-envelope"></i>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <div class="input-group">
+                            <i class="fas fa-lock"></i>
+                            <input type="password" id="password" name="password" required>
+                            <button type="button" class="toggle-password">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="form-options">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="remember">
+                            <span class="checkmark"></span>
+                            Remember me
+                        </label>
+                        <a href="#" class="forgot-password">Forgot Password?</a>
+                    </div>
+                    
+                    <button type="submit" class="login-btn">
+                        <i class="fas fa-sign-in-alt"></i>
+                        Sign In
+                    </button>
+                </form>
+                
+                <div class="social-login">
+                    <p>Or continue with</p>
+                    <div class="social-buttons">
+                        <button class="social-btn google">
+                            <i class="fab fa-google"></i>
+                            Google
+                        </button>
+                        <button class="social-btn facebook">
+                            <i class="fab fa-facebook-f"></i>
+                            Facebook
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="register-link">
+                    <p>Don't have an account? <a href="register.html">Sign up here</a></p>
+                </div>
+            </div>
+            
+            <div class="login-image">
+                <div class="image-content">
+                    <h2>Join Our Beauty Community</h2>
+                    <p>Get exclusive access to new products, special offers, and beauty tips.</p>
+                    <div class="benefits">
+                        <div class="benefit">
+                            <i class="fas fa-gift"></i>
+                            <span>Exclusive Offers</span>
+                        </div>
+                        <div class="benefit">
+                            <i class="fas fa-shipping-fast"></i>
+                            <span>Free Shipping</span>
+                        </div>
+                        <div class="benefit">
+                            <i class="fas fa-star"></i>
+                            <span>Rewards Program</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Enhanced Pre-Footer Section -->
+    <section class="pre-footer">
+        <div class="pre-footer-top">
+            <div class="feature">
+                <div class="feature-icon">
+                    <i class="fas fa-undo"></i>
+                </div>
+                <h4>60-DAY RETURN POLICY</h4>
+                <p>Shop with confidence knowing you have up to 60 days to return any product, hassle-free.</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">
+                    <i class="fas fa-shipping-fast"></i>
+                </div>
+                <h4>FREE SHIPPING</h4>
+                <p>Enjoy fast, free shipping on all orders with no minimum purchase required.</p>
+            </div>
+            <div class="newsletter">
+                <div class="newsletter-header">
+                    <h4>Newsletter Sign Up</h4>
+                    <p>Get exclusive offers and beauty tips delivered to your inbox</p>
+                </div>
+                <form class="newsletter-form">
+                    <div class="input-group">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit">
+                            <i class="fas fa-paper-plane"></i>
+                            SUBSCRIBE
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <div class="pre-footer-bottom">
+            <div class="footer-col brand">
+                <img src="images/vice-logo.png" alt="GandaNation Logo">
+                <p>Stay connected and discover more by visiting us on our social media channels.</p>
+                <div class="social-icons">
+                    <a href="https://facebook.com/vicecosmetics" target="_blank" class="social-link">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://x.com/vicecosmeticsph" target="_blank" class="social-link">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="https://www.instagram.com/vicecosmeticsph/?hl=en" target="_blank" class="social-link">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Information</h4>
+                <ul>
+                    <li><a href="about.html"><i class="fas fa-info-circle"></i> About Us</a></li>
+                    <li><a href="awards.html"><i class="fas fa-trophy"></i> Awards & Achievements</a></li>
+                    <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Discover</h4>
+                <ul>
+                    <li><a href="products.html?category=eyes"><i class="fas fa-eye"></i> Eyes</a></li>
+                    <li><a href="products.html?category=cheeks"><i class="fas fa-heart"></i> Cheeks</a></li>
+                    <li><a href="products.html?category=lips"><i class="fas fa-kiss-wink-heart"></i> Lips</a></li>
+                    <li><a href="products.html?category=face"><i class="fas fa-user"></i> Face</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Locate Us</h4>
+                <div class="contact-info">
+                    <p><i class="fas fa-map-marker-alt"></i> San Juan City, Metro Manila, Philippines 1500</p>
+                    <p><i class="fas fa-phone"></i> +63 994 277 6354</p>
+                    <p><i class="fas fa-envelope"></i> gandanation@gmail.com</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 GandaNation. All Rights Reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Cookie Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="cart.js"></script>
+    <script src="wishlist.js"></script>
+</body>
+</html>
